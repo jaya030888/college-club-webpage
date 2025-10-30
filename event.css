@@ -137,7 +137,7 @@ footer{
     border-radius: 0.5rem;
     box-shadow: 0 0 10px whitesmoke;
     color:#161b22;
-    background:linear-gradient(rgb(242, 242, 244),rgb(127, 105, 253));
+    background-color:beige;
     width: 60rem;
     margin: 3rem 15rem;  
     display: flex;
@@ -202,7 +202,7 @@ span{
         border-radius: 0.3rem;
         box-shadow: 0 0 5px whitesmoke;
         color:  #161b22;
-        background:linear-gradient(rgb(242, 242, 244),rgb(127, 105, 253));
+       background-color:beige;
          text-align: center;
         margin:1rem 20rem
     }
@@ -231,4 +231,5 @@ span{
 
   .event:hover{
       box-shadow: 0 0 20px whitesmoke;
+
 }
